@@ -9,6 +9,21 @@ I turn raw business data into clear answers: what is happening, why it matters, 
 
 ## Data analytics projects
 
+### [Monthly BI Reporting Pack](https://github.com/samiullah5521/bi-reporting-pack)
+
+A complete monthly reporting pack for an online marketplace, built on about 98,000 real orders: KPI dashboard, leadership deck, SQL, metric definitions and data checks.
+
+[![Executive KPI dashboard in Excel](https://raw.githubusercontent.com/samiullah5521/bi-reporting-pack/main/images/dashboard.png)](https://github.com/samiullah5521/bi-reporting-pack)
+
+- **Dashboard and self-serve template:** pick a month or state, or compare any two periods.
+- **Monthly deck:** July sales looked 1.7% higher than June, but fell 1.6% per day.
+- **Data quality:** 19 SQL checks, plus a recount from the raw files with no differences.
+- **AI report review:** an AI-written report scored, corrected and rewritten.
+
+**Built with:** SQL Server (T-SQL), Excel, PowerPoint, Python, with AI assistance
+
+[Monthly deck (PDF)](https://github.com/samiullah5521/bi-reporting-pack/blob/main/deliverables/monthly_performance_july_2018.pdf) · [SQL reports](https://github.com/samiullah5521/bi-reporting-pack/tree/main/sql/adhoc) · [All files](https://github.com/samiullah5521/bi-reporting-pack/tree/main/deliverables)
+
 ### [E-commerce Marketplace Performance Audit](https://github.com/samiullah5521/olist-marketplace-audit)
 
 An end-to-end audit of about 98,000 orders (R$ 13.45M in product sales) from Olist, a Brazilian online marketplace, using its public dataset.
