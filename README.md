@@ -4,7 +4,7 @@
 
 I turn raw business data into clear answers: what is happening, why it matters, and what to do next. My recent work focuses on e-commerce: sales, delivery, customer retention and seller performance.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samiullah-0A66C2)](https://www.linkedin.com/in/sami-ullah-2467303b1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samiullah-0A66C2)](https://www.linkedin.com/in/sami-ullah-560430458)
 [![Email](https://img.shields.io/badge/Email-samijhattair%40gmail.com-D14836)](mailto:samijhattair@gmail.com)
 
 ## Data analytics projects
@@ -63,4 +63,4 @@ A SQL Server data warehouse that combines ERP and CRM data into one star schema,
 
 ## Let's talk
 
-I'm open to data analyst roles and data-focused collaborations. Reach me by [email](mailto:samijhattair@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/sami-ullah-2467303b1).
+I'm open to data analyst roles and data-focused collaborations. Reach me by [email](mailto:samijhattair@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/sami-ullah-560430458).
